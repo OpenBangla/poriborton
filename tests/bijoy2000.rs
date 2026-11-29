@@ -975,8 +975,8 @@ fn test_155() {
 
 #[test]
 fn test_156() {
-    assert_eq!(unicode_to_bijoy("প্ল"), "c­");
-    assert_eq!(unicode_to_bijoy("আপ্লুত"), "Avc­“Z");
+    assert_eq!(unicode_to_bijoy("প্ল"), "c\u{AD}");
+    assert_eq!(unicode_to_bijoy("আপ্লুত"), "Avc\u{AD}“Z");
 }
 
 #[test]
@@ -1040,8 +1040,8 @@ fn test_165() {
 
 #[test]
 fn test_166() {
-    assert_eq!(unicode_to_bijoy("ব্ল"), "e­");
-    assert_eq!(unicode_to_bijoy("ব্লাউজ"), "e­vDR");
+    assert_eq!(unicode_to_bijoy("ব্ল"), "e\u{AD}");
+    assert_eq!(unicode_to_bijoy("ব্লাউজ"), "e\u{AD}vDR");
 }
 
 #[test]
