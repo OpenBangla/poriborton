@@ -8,15 +8,21 @@ A Rust crate for interconversion between Unicode and various Bengali ANSI encodi
 
 ## Supports
 * Unicode to Bijoy 2000 encoding
+* Unicode to Bijoy 52 encoding
 
 ## Example
 ```rust
 use poriborton::bijoy2000::unicode_to_bijoy;
+use poriborton::bijoy52::unicode_to_bijoy52;
 
 fn main() {
-    // Converts Unicode to Bijoy2000 encoding.
-    
+    // Converts Unicode to Bijoy 2000 encoding.
     assert_eq!(unicode_to_bijoy("আমি বাংলায় গান গাই"), "Avwg evsjvq Mvb MvB");
+
+    // ক্ষ is ¶ in Bijoy 2000 and ÿ in Bijoy 52.
+    // wkÿv is the Bijoy 52 spelling of শিক্ষা in the samples attached to
+    // https://github.com/OpenBangla/OpenBangla-Keyboard/issues/429
+    assert_eq!(unicode_to_bijoy52("শিক্ষা"), "wkÿv");
 }
 ```
 
